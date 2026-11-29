@@ -265,6 +265,12 @@ npm run smoke
 - [Optional Gemini OAuth](docs/GOOGLE_OAUTH.md)
 - [CLI Reference](docs/CLI_REFERENCE.md)
 
+## Deployment readiness checklist
+
+Before granting a client write access, confirm that HTTPS is working, the service is restricted to trusted networks, the installation is claimed by its intended owner, and the client's OAuth scopes match its actual responsibilities. Start with read-only access. Review [Security & Threat Model](docs/SECURITY.md), [Operations](docs/OPERATIONS.md) and [Supported platforms](docs/SUPPORTED_PLATFORMS.md) before expanding privileges.
+
+For troubleshooting, gather the server version, platform, relevant operation identifier and sanitized logs. Do not include bearer tokens, owner passwords, private keys or unredacted environment files.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
