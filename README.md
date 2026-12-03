@@ -13,7 +13,11 @@ ServerOps MCP connects compatible AI clients to a Linux host through the standar
 
 ![ServerOps MCP authorization with a fictional read-only client](docs/screenshots/serverops-health.png)
 
-[Resource monitoring example](docs/screenshots/serverops-resources.png) · [Diagnostics example](docs/screenshots/serverops-diagnostics.png). These previews render the application's authorization template using fictional clients and read-only scopes.
+The authorization screen above uses a fictional client and the read-only scope. The two illustrations below show example results with sample data.
+
+![Example Linux resource report with CPU load, memory, and disk usage](docs/screenshots/serverops-resources-report.png)
+
+![Example systemd status report with active and inactive services](docs/screenshots/serverops-service-report.png)
 
 ## Security notice
 
