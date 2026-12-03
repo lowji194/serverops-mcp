@@ -9,6 +9,12 @@
 
 ServerOps MCP connects compatible AI clients to a Linux host through the standard [Model Context Protocol](https://modelcontextprotocol.io/). It provides scoped OAuth authorization, host diagnostics, filesystem operations, systemd management, an isolated execution engine, guarded network access, and a staged project deployment workflow.
 
+## Authorization interface
+
+![ServerOps MCP authorization with a fictional read-only client](docs/screenshots/serverops-health.png)
+
+[Resource monitoring example](docs/screenshots/serverops-resources.png) · [Diagnostics example](docs/screenshots/serverops-diagnostics.png). These previews render the application's authorization template using fictional clients and read-only scopes.
+
 ## Security notice
 
 **The production systemd service runs as root because its purpose is host administration.** A client authorized with the `system:admin` scope can perform root-level operations on the host, including executing commands. Treat this scope as equivalent to granting trusted remote administrator access.
